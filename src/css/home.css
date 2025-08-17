@@ -1,0 +1,13 @@
+.content{
+    display: flex;
+    flex-direction: column;
+    row-gap: 100px;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    padding:50px;
+}
+h1{
+    color:red;
+    font-family: cursive;
+}

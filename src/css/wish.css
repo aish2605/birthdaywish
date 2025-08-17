@@ -1,0 +1,77 @@
+.main{
+    height:100vh;
+    width:100vw;
+    align-items: center;
+    justify-content: center;
+    background-color:white;
+    justify-items: center;
+   padding: 20px 50px;
+   display: flex;
+   flex-direction: column;
+   row-gap: 50px;
+
+}
+.chil2 h1{
+    padding:30px;
+     color:rgb(145, 96, 105);
+    font-family: cursive;
+    font-size: 50px;
+}
+
+.ballon{
+    display: flex;
+    flex-direction: row;
+column-gap: 130px;
+
+}
+.ballon img{
+    padding:20px;
+}
+
+.parent{
+    
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+     column-gap: 150px;
+   
+
+}
+
+.child1 img{
+    height:450px;
+    width:350px;
+    border-radius: 20px;
+
+}
+.child2{
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+    align-items: center;
+    justify-content: center;
+    font-family: cursive;
+    word-spacing: 2px;
+    line-break: normal;
+}
+
+.child3 img{
+   padding:10px;
+
+}
+.child2 button{
+    border-radius: 20px;
+    border:none;
+    outline:none;
+    background-color: rgb(181, 36, 238);
+    color:white;
+    height:40px;
+    width:130px;
+    font-size: 15px;
+    font-weight: 400px;
+
+
+}
+
+
