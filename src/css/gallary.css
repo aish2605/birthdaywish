@@ -1,0 +1,76 @@
+.gallery-page {
+  background: #000;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.gallery-title {
+  font-size: 50px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  background: linear-gradient(to right, #ff6699, #ffcc66);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeIn 2s ease;
+}
+
+/* Grid layout with auto rows */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-auto-rows: 200px;
+  gap: 10px;
+}
+
+/* Basic image styling */
+.gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  opacity: 0;
+  transform: scale(0.8);
+  animation: showUp 0.8s forwards;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.1);
+}
+
+/* Different span classes for variation */
+.span-0 { grid-row: span 2; }   /* tall */
+.span-1 { grid-column: span 2; } /* wide */
+.span-2 { grid-row: span 2; grid-column: span 2; } /* big box */
+.span-3 { grid-row: span 1; grid-column: span 1; } /* normal */
+.span-4 { grid-row: span 2; }   /* tall again */
+
+/* animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes showUp {
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* delays for stagger effect */
+.delay-0 { animation-delay: 0s; }
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+.delay-4 { animation-delay: 0.8s; }
+.delay-5 { animation-delay: 1s; }
+.delay-6 { animation-delay: 1.2s; }
+.delay-7 { animation-delay: 1.4s; }
+.delay-8 { animation-delay: 1.6s; }
+.delay-9 { animation-delay: 1.8s; }
